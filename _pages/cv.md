@@ -63,6 +63,16 @@ Memberships
 * Provisionary Member, Philippine-American Academy of Science and Engineering (since 23 Jun 2024)
 * Member, Philippine Institute of Chemical Engineers (PIChE) - Metro Manila Academe Chapter
 
+Competitions
+======
+* Team Leader, International Collegiate Artificial Intelligence Contest (ICAIC 2026)
+  * Coached a 3-member undergraduate team representing the Philippines for an AI contest
+  * Venue: National University of Singapore, 6-12 December, 2026
+* Coach, Philippine Institute of Chemical Engineers - National Quiz Bowl (PIChE Quiz Bowl 2016)
+  * Coached a 4-member undergraduate team representing UP Diliman for a Chemical Engineering contest
+  * Venue: Boracay, Philippines, 17-20 February, 2016
+  * Won First Place
+
 Awards
 ======
 * **Outstanding Young Scientist (OYS) Award** in the field of Energy and Power
