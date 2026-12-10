@@ -63,11 +63,19 @@ Memberships
 * Provisionary Member, Philippine-American Academy of Science and Engineering (since 23 Jun 2024)
 * Member, Philippine Institute of Chemical Engineers (PIChE) - Metro Manila Academe Chapter
 
-Competitions
+Major Competitions
 ======
 * Team Leader, International Collegiate Artificial Intelligence Contest (ICAIC 2026)
   * Coached a 3-member undergraduate team representing the Philippines for an AI contest
   * Venue: National University of Singapore, 6-12 December, 2026
+* Judge / Problem Setter, Algolympics 2021
+  * Contributed problems and served as a judge in a national programming contest
+  * Hosted by ACM (Association for Computing Machinery) - UP Diliman Student Chapter
+  * Venue: Online, 20 March, 2021
+* Judge / Problem Setter, ACM-ICPC Asia Manila Regional Contest 2017
+  * ACM ICPC (International Collegiate Programming Contest)
+  * Contributed problems in an international programming contest
+  * Venue: Ateneo de Manila University, 13-15 December, 2017
 * Coach, Philippine Institute of Chemical Engineers - National Quiz Bowl (PIChE Quiz Bowl 2016)
   * Coached a 4-member undergraduate team representing UP Diliman for a Chemical Engineering contest
   * Venue: Boracay, Philippines, 17-20 February, 2016
